@@ -10,5 +10,5 @@ SELECT l.name AS language_name, COUNT(*) AS num_releases
 FROM release AS r
     JOIN language AS l ON l.id = r.language
 GROUP BY l.name
-ORDER BY num_releases DESC
+ORDER BY num_releases DESC, language_name ASC
 LIMIT 10;
